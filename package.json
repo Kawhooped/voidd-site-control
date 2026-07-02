@@ -1,0 +1,17 @@
+{
+  "name": "voidd-neural",
+  "version": "0.1.0",
+  "description": "AI/ML utility library — activation functions, loss functions, training helpers, metrics, and Claude API wrappers in JavaScript and Python",
+  "type": "module",
+  "main": "js/index.js",
+  "exports": {
+    "./activation": "./js/activation/index.js",
+    "./loss": "./js/loss/index.js",
+    "./data": "./js/data/index.js",
+    "./training": "./js/training/index.js",
+    "./metrics": "./js/metrics/index.js",
+    "./ai-api": "./js/ai-api/index.js"
+  },
+  "keywords": ["neural-network", "machine-learning", "AI", "deep-learning", "utilities"],
+  "license": "MIT"
+}
